@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="assets/saxonite-logo.jpeg" alt="Saxonite Securities" width="720">
+</p>
+
 # Saxonite Securities
 
 **Independent Canadian engineering and research**  
