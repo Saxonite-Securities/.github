@@ -22,6 +22,7 @@ An independently developed, Go-native machine learning and compute ecosystem enc
 | GoInferno | Model inference and serving |
 | GoBlaze | Accelerator integration and Kubernetes device management |
 | PodBro | Kubernetes workload lifecycle management |
+| PHIPPS | Optional, independently versioned module |
 
 The project includes native HIP and CUDA backend development, Docker packaging and Kubernetes integration. Numerical correctness, explicit resource ownership and reproducible validation guide development. Distributed execution and additional accelerator support are development directions, not claims of completed production qualification.
 
