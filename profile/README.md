@@ -28,6 +28,33 @@ The project includes native HIP and CUDA backend development, Docker packaging a
 
 **Proprietary project. Source code and implementation details are not publicly distributed.**
 
+### Iron Auth — alliance-scale identity and operations
+
+<p align="center">
+  <img src="assets/iron-auth.png" alt="Iron Auth" width="420">
+</p>
+
+What happens when one engineer rebuilds the entire identity and operations layer for a player alliance, alone, in under three weeks?
+
+Iron Auth is a full corporation and alliance platform: EVE SSO identity, groups and roles synced to Discord, recruitment with AI-assisted vetting, fleet tracking, intel tooling, ship replacement, mining tax, industry, wallets, structures. 110 API routes, 42 database tables, 26 operator screens, a desktop intel agent. Builder-tested at **60,000 concurrent users**.
+
+| Layer | What runs there |
+| --- | --- |
+| Identity | EVE SSO, JWT sessions, character allowlists, encrypted token vault (AES-256-GCM) |
+| Operations | Fleets, SRP, mining tax, industry, structures, wallets |
+| Intelligence | Spai Watch vetting, hostile tracking, killfeed, desktop agent |
+| Platform | Go/Gin, React 19, PostgreSQL 18, Kubernetes, Envoy |
+
+Security is not a feature list here, it is the foundation: single-use OAuth state, httpOnly sessions with CSRF defence, login throttling, least-privilege service boundaries, coordinated disclosure when the ecosystem gets it wrong.
+
+Built by a real developer with real enterprise scaling discipline, not assembled from templates. No backdoors, no hidden access, no telemetry phoning home: the operator holds the keys, the token vault is encrypted at rest, and every privileged action is logged. That is the difference between an auth system you rent and infrastructure you own.
+
+It scales both ways. Up, to coalition size at 60,000 concurrent. Down, to a small alliance running on modest, inexpensive infrastructure without giving up enterprise-grade identity, intel, and operations tooling. Better for the player: one login, their data visible to them, groups and services that just work. Better for alliance and coalition leadership: real visibility, real control, audit trails, and no single maintainer's server holding your organization hostage.
+
+**Proprietary project. Source code and implementation details are not publicly distributed.**
+
+Curious what it would take to run your organization on infrastructure like this? That conversation starts with Saxonite Securities.
+
 ### Upstream engineering
 
 Selected contributions by [Daine W. Ball](https://github.com/daineball) to the ROCm ecosystem. The original upstream records preserve authorship, context and current review status.
