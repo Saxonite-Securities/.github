@@ -53,6 +53,17 @@ Independent theoretical and computational research exploring feedback-specific c
 
 The computational companion uses published experimental records and analytical controls. It is independent research, not research conducted on behalf of CERN or a claim of new CERN experimental results.
 
+### Vesuvius Challenge — joint research and recognized contribution
+
+In collaboration with Ryan Gurganious (DarthCeltic), as Team Cinder Covenant, Daine W. Ball contributed to ARGUS research on CT-to-surface workflows, ink detection, and reproducible scientific validation. Their single-pass Hecate inference optimization received a **$250 Vesuvius Challenge Progress Prize**, with an approximately 35% reduction in measured processing time on the documented paired-output workload.
+
+- [Official Vesuvius Challenge winners](https://scrollprize.org/winners)
+- [Hecate contribution](https://huggingface.co/scrollprize/hecate/discussions/1)
+- [ARGUS source and evidence](https://github.com/DarthCeltic/argus/tree/main/docs/september_2026)
+- [Joint research baselines](https://huggingface.co/darthceltic85/argus-research-baselines) and [research resources](https://huggingface.co/datasets/darthceltic85/argus-research-resources)
+
+The recognition concerns an engineering optimization, not a confirmed unread-scroll reading or a validated improvement in ink detection accuracy.
+
 ### Security and systems engineering
 
 Authentication and authorization, API security, vulnerability research, remediation and responsible disclosure. Testing is performed only on systems for which the relevant authorization exists. Public disclosures are limited to material cleared for publication.
